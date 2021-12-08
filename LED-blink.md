@@ -1,5 +1,7 @@
 # LED blink - Tutorial
 
+![](https://pipe.miroware.io/61a64415fb41a743fb85e6d7/1.png)
+
 ## 1. At first start the Thonny Python IDE
 
 ***
