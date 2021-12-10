@@ -1,2 +1,2 @@
 Actual Project I am working on:
-- LED Control
+- LED Control with GUI
